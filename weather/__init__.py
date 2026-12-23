@@ -1,0 +1,1 @@
+"""Daily weather ETL pipeline using the Open-Meteo Archive API."""

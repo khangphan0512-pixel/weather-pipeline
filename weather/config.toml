@@ -1,0 +1,42 @@
+[pipeline]
+start_date = "2026-09-01"
+end_date = "2026-09-30"
+
+[paths]
+raw_dir = "data/weather/raw"
+parquet_dir = "data/weather/daily"
+db_path = "data/weather/weather.db"
+
+[api]
+base_url = "https://archive-api.open-meteo.com/v1/archive"
+hourly = ["temperature_2m", "precipitation"]
+timeout = 30
+
+[retry]
+attempts = 4
+base_delay = 1.0
+
+[[cities]]
+name = "Lahore"
+lat = 31.5497
+lon = 74.3436
+
+[[cities]]
+name = "Austin"
+lat = 30.2672
+lon = -97.7431
+
+[[cities]]
+name = "Berlin"
+lat = 52.5200
+lon = 13.4050
+
+[[cities]]
+name = "Nairobi"
+lat = -1.2921
+lon = 36.8219
+
+[[cities]]
+name = "Lima"
+lat = -12.0464
+lon = -77.0428
